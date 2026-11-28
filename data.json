@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T15:00:33Z",
+  "updated_at": "2026-11-28T17:00:41Z",
   "rows": [
     {
       "id": "423c5ab5-32d3-81d2-bb4b-e4665c09f1e6",
@@ -3358,8 +3358,8 @@
       "localizacao": "",
       "comissao": null,
       "valorVenda": 256250,
-      "reservada": "SIM",
-      "dataReserva": "2026-11-27T17:00:00.000+00:00"
+      "reservada": "NÃO",
+      "dataReserva": null
     },
     {
       "id": "33cc5ab5-32d3-803a-aec3-fbedd0aa783f",
