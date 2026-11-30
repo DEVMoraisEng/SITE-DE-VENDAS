@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:10:51Z",
+  "updated_at": "2026-11-30T19:20:54Z",
   "rows": [
     {
       "id": "423c5ab5-32d3-81d2-bb4b-e4665c09f1e6",
@@ -8829,7 +8829,7 @@
       "setor": "ACROPOLE",
       "tipo": 1,
       "modelo": "NÃO",
-      "cliente": "",
+      "cliente": "KASIENY ALVES DA SILVA",
       "avaliacao": 355000,
       "valorMao": 285000,
       "entregou": "",
@@ -8909,7 +8909,7 @@
       "cidade": "GOIÂNIA",
       "link": "https://drive.google.com/drive/folders/1ADoZhPG7PQtos7xii-OcJtyGOhblMz4F?usp=drive_link",
       "obs": "",
-      "qtd": 7
+      "qtd": 6
     },
     {
       "id": "33dc5ab5-32d3-8032-8ba8-c7897dc08d20",
