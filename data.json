@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01T20:20:57Z",
+  "updated_at": "2026-12-01T20:30:54Z",
   "rows": [
     {
       "id": "429c5ab5-32d3-8114-8aac-fc1fab2e4a49",
       "endereco": "RPB 24 QD 26A LT 1/2",
       "casa": 1,
       "ref": "",
-      "setor": "",
+      "setor": "PQ DOS BURITIS",
       "tipo": null,
       "modelo": "",
       "cliente": "",
