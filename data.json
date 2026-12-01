@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T23:46:33Z",
+  "updated_at": "2026-12-01T00:00:55Z",
   "rows": [
     {
       "id": "423c5ab5-32d3-81d2-bb4b-e4665c09f1e6",
@@ -2238,8 +2238,8 @@
       "localizacao": "",
       "comissao": null,
       "valorVenda": null,
-      "reservada": "SIM",
-      "dataReserva": "2026-11-30"
+      "reservada": "NÃO",
+      "dataReserva": null
     },
     {
       "id": "36fc5ab5-32d3-80ae-af29-c2c0f46380ce",
@@ -8838,8 +8838,8 @@
       "localizacao": "https://www.google.com/maps/place/16%C2%B044'48.7%22S+49%C2%B021'25.3%22W/@-16.7468567,-49.3595886,794m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d-16.7468567!4d-49.3570137?hl=pt-BR&entry=ttu&g_ep=EgoyMDI2MDgyNi4wIKXMDSoASAFQAw%3D%3D",
       "comissao": null,
       "valorVenda": 300000,
-      "reservada": "SIM",
-      "dataReserva": "2026-11-30"
+      "reservada": "NÃO",
+      "dataReserva": null
     },
     {
       "id": "33cc5ab5-32d3-8063-935c-f5f7ffdef64c",
