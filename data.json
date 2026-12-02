@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T18:31:00Z",
+  "updated_at": "2026-12-02T19:00:40Z",
   "rows": [
     {
       "id": "429c5ab5-32d3-8114-8aac-fc1fab2e4a49",
@@ -5008,7 +5008,7 @@
       "ref": "RR42",
       "setor": "RAVENA",
       "tipo": 1,
-      "modelo": "SIM",
+      "modelo": "NÃO",
       "cliente": "WESLEY FERREIRA DA SILVA",
       "avaliacao": 375000,
       "valorMao": 285000,
@@ -5488,7 +5488,7 @@
       "ref": "RR18",
       "setor": "RAVENA",
       "tipo": 1,
-      "modelo": "SIM",
+      "modelo": "NÃO",
       "cliente": "SUZANE DOS SANTOS OLIVEIRA S NASCIMENTO",
       "avaliacao": 342932,
       "valorMao": 285000,
@@ -6350,8 +6350,8 @@
       "tipo": 1,
       "modelo": "",
       "cliente": "",
-      "avaliacao": null,
-      "valorMao": null,
+      "avaliacao": 356000,
+      "valorMao": 280000,
       "entregou": "",
       "fotos": "",
       "layout": "",
@@ -8961,7 +8961,7 @@
       "cidade": "SENADOR CANEDO",
       "link": "pqdosburitis.html",
       "obs": "",
-      "qtd": 1
+      "qtd": 2
     },
     {
       "id": "33dc5ab5-32d3-800e-85e3-feaaa51d7480",
