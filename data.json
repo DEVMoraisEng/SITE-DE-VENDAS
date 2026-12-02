@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:01:43Z",
+  "updated_at": "2026-12-02T19:11:26Z",
   "rows": [
     {
       "id": "429c5ab5-32d3-8114-8aac-fc1fab2e4a49",
@@ -7108,7 +7108,7 @@
       "ref": "M9",
       "setor": "MARQUES DE ABREU",
       "tipo": 1,
-      "modelo": "SIM",
+      "modelo": "NÃO",
       "cliente": "",
       "avaliacao": 300000,
       "valorMao": 266000,
@@ -7268,14 +7268,14 @@
       "ref": "M1",
       "setor": "MARQUES DE ABREU",
       "tipo": 1,
-      "modelo": "",
+      "modelo": "SIM",
       "cliente": "",
       "avaliacao": 350000,
       "valorMao": 275500,
       "entregou": "",
       "fotos": "https://drive.google.com/drive/folders/1ne8q7MhWHEfh1DfgMbs6mLVFYfByIC3I?usp=drive_link",
       "layout": "https://drive.google.com/file/d/1JX7Wb40Dzx-t8fO1KRfXILmPkLgV7aej/view?usp=drive_link",
-      "localizacao": "",
+      "localizacao": "https://maps.app.goo.gl/5VEoywnFBJe4BBip8",
       "comissao": null,
       "valorVenda": 290000,
       "reservada": "NÃO",
