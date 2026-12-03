@@ -659,7 +659,7 @@ function calcStatus(row, all){
   if(ehModelo && !entregou){
     const haOutro = all.some(r=>
       (r.setor||'').trim().toUpperCase()===SETOR &&
-      r.tipo===row.tipo && r.endereco!==row.endereco &&
+      r.tipo===row.tipo && !((r.endereco||'').trim()===(row.endereco||'').trim() && String(r.casa||'')===String(row.casa||'')) /* 03/12/26: a outra casa do MESMO lote também conta (igual à tabela) */ &&
       r.valorMao!=null && !(r.cliente&&r.cliente.trim())
     );
     return haOutro ? 'modvend' : 'vendida';
