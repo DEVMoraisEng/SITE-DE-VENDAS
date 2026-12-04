@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T15:30:53Z",
+  "updated_at": "2026-12-04T15:40:53Z",
   "rows": [
     {
       "id": "42cc5ab5-32d3-8110-a238-ebdcb5bbfe41",
@@ -7269,7 +7269,7 @@
       "setor": "MARQUES DE ABREU",
       "tipo": 2,
       "modelo": "SIM",
-      "cliente": "",
+      "cliente": "ULISSES MARCELO PEREIRA",
       "avaliacao": 520000,
       "valorMao": 408500,
       "entregou": "",
@@ -8957,7 +8957,7 @@
       "cidade": "GOIÂNIA",
       "link": "marquesdeabreu.html",
       "obs": "",
-      "qtd": 6
+      "qtd": 5
     },
     {
       "id": "33dc5ab5-32d3-8092-a813-f5ed47cec3c8",
