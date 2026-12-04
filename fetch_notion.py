@@ -136,6 +136,22 @@ def _reserva_cliente(page):
     """Tem cliente e o contrato de compra e venda ainda não foi armazenado -> RESERVADA (sem prazo)."""
     return bool(str(get_prop(page, "CLIENTES ") or "").strip()) and not _armazenou(page)
 
+
+def publicavel(rows):
+    """Linhas do que vai para o data.json, que é PÚBLICO: sem nome de cliente e sem comissão.
+
+    O mapa só precisa saber se a casa está vendida; cada tela converte `vendida` em `cliente` na função
+    `adaptar`. A regra de VENDIDA (REGRAS-TRAVADAS.md) já foi aplicada em normalize_venda, que só preenche
+    `cliente` ('VENDIDA') quando ARMAZENOU CONTRATO COMPRA E VENDA? = SIM/ÁGIO. Não altera a lista recebida.
+    """
+    saida = []
+    for r in rows:
+        n = {k: v for k, v in r.items() if k not in ("cliente", "comissao")}
+        n["vendida"] = bool(str(r.get("cliente") or "").strip())
+        saida.append(n)
+    return saida
+
+
 def normalize_disp(page):
     # Tenta variações de nome de propriedade
     def gp(*names):
@@ -225,7 +241,8 @@ if __name__ == "__main__":
     # 5. Salva JSON
     output = {
         "updated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "rows": rows_vendas,
+        # a contagem de disponíveis acima já leu `cliente`; daqui para a frente o dado é público
+        "rows": publicavel(rows_vendas),
         "disponibilidades": rows_disp,
     }
     with open(OUTPUT, "w", encoding="utf-8") as f:
