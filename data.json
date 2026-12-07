@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T15:10:51Z",
+  "updated_at": "2026-12-07T15:20:48Z",
   "rows": [
     {
       "id": "42cc5ab5-32d3-8110-a238-ebdcb5bbfe41",
@@ -7448,14 +7448,14 @@
       "ref": "J13",
       "setor": "JOÃO BRAZ",
       "tipo": 1,
-      "modelo": "",
+      "modelo": "SIM",
       "cliente": "",
       "avaliacao": null,
       "valorMao": 266000,
       "entregou": "",
-      "fotos": "",
+      "fotos": "https://drive.google.com/drive/folders/1SDtI8FLU3TNmDgjGOA9nBip6P2sOmwKj?usp=drive_link",
       "layout": "https://drive.google.com/file/d/1RSCzHYXxM9vVZzX1ORz6UwQqGEm27TBd/view?usp=drive_link",
-      "localizacao": "",
+      "localizacao": "https://www.google.com/maps/place/16%C2%B041'01.7%22S+49%C2%B021'04.3%22W/@-16.6838074,-49.3537636,794m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d-1",
       "comissao": null,
       "valorVenda": 280000,
       "reservada": "NÃO",
@@ -7508,7 +7508,7 @@
       "ref": "J10",
       "setor": "JOÃO BRAZ",
       "tipo": 1,
-      "modelo": "SIM",
+      "modelo": "NÃO",
       "cliente": "ALESSANDRO BATISTA VIANA RODRIGUES ",
       "avaliacao": 315000,
       "valorMao": 261250,
