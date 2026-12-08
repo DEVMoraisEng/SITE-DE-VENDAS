@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:00:38Z",
+  "updated_at": "2026-12-08T20:30:53Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-810c-9de9-c947d56477a5",
@@ -3726,7 +3726,7 @@
       "setor": "TERRABELA CERRADO",
       "tipo": 1,
       "modelo": "",
-      "cliente": "",
+      "cliente": "VENDIDA",
       "avaliacao": 276000,
       "valorMao": 250000,
       "entregou": "",
@@ -3735,9 +3735,9 @@
       "localizacao": "",
       "comissao": null,
       "valorVenda": 256250,
-      "reservada": "SIM",
+      "reservada": "NÃO",
       "dataReserva": null,
-      "motivoReserva": "CLIENTE"
+      "motivoReserva": ""
     },
     {
       "id": "33cc5ab5-32d3-803a-aec3-fbedd0aa783f",
