@@ -100,9 +100,9 @@ def normalize_venda(page):
         "setor":    get_prop(page, "SETOR") or "",
         "tipo":     get_prop(page, "TIPO"),
         "modelo":   get_prop(page, "MODELO?") or "",
-        # REGRA TRAVADA (Morais, 11/11/2026): VENDIDA = cliente + DATA DA VENDA. Sem a data, o nome não
-        # conta como venda no mapa (ver REGRAS-TRAVADAS.md).
-        "cliente":  (get_prop(page, "CLIENTES ") or "") if gp_(page, "DATA DA VENDA", "DATA DA VENDA ") else "",
+        # REGRA TRAVADA (Morais, versão de 08/12/2026): VENDIDA = ARMAZENOU CONTRATO COMPRA E VENDA? = SIM/ÁGIO.
+        # Com cliente e sem contrato armazenado = RESERVADA sem prazo (ver abaixo e REGRAS-TRAVADAS.md).
+        "cliente":  "VENDIDA" if _armazenou(page) else "",
         "avaliacao":get_prop(page, "AVALIAÇÃO"),
         "valorMao": get_prop(page, " VALOR NA MÃO "),
         "entregou": get_prop(page, "ENTEGOU A CASA E PEGOU TERMO DE ENTREGA?") or "",
@@ -116,10 +116,25 @@ def normalize_venda(page):
         # das 24h na tela. Quem preenche essa data é o Apps Script
         # (verificarReservas), não a pessoa; se a coluna ainda não existir no
         # Notion, vem vazia e o site só mostra "Reservada 24h", sem contagem.
-        "reservada": gp_(page, "RESERVADA", "RESERVADA?", "RESERVADA ") or "",
-        "dataReserva": gp_(page, "DATA DA RESERVA", "DATA RESERVA",
-                           "DATA DA RESERVA ", "INÍCIO DA RESERVA"),
+        "reservada": "SIM" if _reserva_cliente(page) else (gp_(page, "RESERVADA", "RESERVADA?", "RESERVADA ") or ""),
+        "dataReserva": None if _reserva_cliente(page) else gp_(page, "DATA DA RESERVA", "DATA RESERVA",
+                                                               "DATA DA RESERVA ", "INÍCIO DA RESERVA"),
+        "motivoReserva": "CLIENTE" if _reserva_cliente(page) else "",
     }
+
+
+def _sem_acento(x):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", str(x or "")) if unicodedata.category(c) != "Mn").strip().upper()
+
+
+def _armazenou(page):
+    return _sem_acento(gp_(page, "ARMAZENOU CONTRATO COMPRA E VENDA?", "ARMAZENOU CONTRATO COMPRA E VENDA? ")) in ("SIM", "AGIO")
+
+
+def _reserva_cliente(page):
+    """Tem cliente e o contrato de compra e venda ainda não foi armazenado -> RESERVADA (sem prazo)."""
+    return bool(str(get_prop(page, "CLIENTES ") or "").strip()) and not _armazenou(page)
 
 def normalize_disp(page):
     # Tenta variações de nome de propriedade
@@ -193,7 +208,8 @@ if __name__ == "__main__":
         setor = r.get("setor", "")
         if not setor:
             continue
-        sem_cliente = not bool(r.get("cliente", "").strip())
+        # reservada por cliente (sem contrato armazenado) também não está disponível
+        sem_cliente = not bool(r.get("cliente", "").strip()) and r.get("motivoReserva") != "CLIENTE"
         if setor in SETORES_CANEDO:
             tem_valor = bool(r.get("valorMao"))
         else:

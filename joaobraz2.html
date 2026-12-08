@@ -473,6 +473,8 @@ function reservaAtiva(row){
   return (Date.now() - ini.getTime()) < RESERVA_MS;
 }
 function textoReserva(row){
+  /* 08/12/2026: com cliente e sem contrato de compra e venda armazenado = reservada, sem prazo */
+  if(String(row && row.motivoReserva || '').toUpperCase() === 'CLIENTE') return 'Reservada';
   const ini = reservaInicio(row);
   if(!ini) return 'Reservada 24h';
   const falta = RESERVA_MS - (Date.now() - ini.getTime());
@@ -640,9 +642,10 @@ async function loadData(){
   }
 }
 
-/* REGRA TRAVADA PELO DONO (Morais, 11/11/2026) — casas de rua: VENDIDA = cliente + DATA DA VENDA (decidido no
-   portal, fetch_vendas.py); RESERVADA = SIM por 24 h. Sem régua de sinal nem de contrato. Este mapa é diferente
-   do mapa do condomínio. NÃO ALTERAR sem pedido do próprio Morais — ver REGRAS-TRAVADAS.md. */
+/* REGRA TRAVADA PELO DONO (Morais, versão de 08/12/2026) — casas de rua, decidida no portal (fetch_vendas.py):
+   VENDIDA = ARMAZENOU CONTRATO COMPRA E VENDA? = SIM; com cliente e sem contrato armazenado = RESERVADA (sem prazo);
+   reserva manual = SIM por 24 h. Este mapa é diferente do mapa do condomínio. NÃO ALTERAR sem pedido do próprio
+   Morais — ver REGRAS-TRAVADAS.md. */
 function calcStatus(row, all){
   const s = (row.setor||'').trim().toUpperCase();
   if(s !== 'JOÃO BRAZ') return null;

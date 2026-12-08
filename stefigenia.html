@@ -416,6 +416,8 @@ function reservaAtiva(row){
   return (Date.now() - ini.getTime()) < RESERVA_MS;
 }
 function textoReserva(row){
+  /* 08/12/2026: com cliente e sem contrato de compra e venda armazenado = reservada, sem prazo */
+  if(String(row && row.motivoReserva || '').toUpperCase() === 'CLIENTE') return 'Reservada';
   const ini = reservaInicio(row);
   if(!ini) return 'Reservada 24h';
   const falta = RESERVA_MS - (Date.now() - ini.getTime());
