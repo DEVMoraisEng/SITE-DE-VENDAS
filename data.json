@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T12:10:50Z",
+  "updated_at": "2026-12-08T12:40:49Z",
   "rows": [
     {
       "id": "42cc5ab5-32d3-8110-a238-ebdcb5bbfe41",
@@ -6409,7 +6409,7 @@
       "setor": "PQ DOS BURITIS",
       "tipo": 1,
       "modelo": "",
-      "cliente": "",
+      "cliente": "SERGIO HENRIQUE GARCIA QUINTANILHA E Micheli Miranda de Souza",
       "avaliacao": 356000,
       "valorMao": 280000,
       "entregou": "",
@@ -6417,7 +6417,7 @@
       "layout": "",
       "localizacao": "",
       "comissao": null,
-      "valorVenda": null,
+      "valorVenda": 295000,
       "reservada": "NÃO",
       "dataReserva": null
     },
@@ -9021,7 +9021,7 @@
       "cidade": "SENADOR CANEDO",
       "link": "pqdosburitis.html",
       "obs": "",
-      "qtd": 2
+      "qtd": 1
     },
     {
       "id": "33dc5ab5-32d3-800e-85e3-feaaa51d7480",
