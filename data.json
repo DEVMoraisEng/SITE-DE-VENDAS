@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:10:58Z",
+  "updated_at": "2026-12-09T14:40:57Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -7107,7 +7107,7 @@
       "setor": "PQ DOS BURITIS",
       "tipo": 1,
       "modelo": "",
-      "cliente": "",
+      "cliente": "VENDIDA",
       "avaliacao": 356000,
       "valorMao": 280000,
       "entregou": "",
@@ -7116,9 +7116,9 @@
       "localizacao": "",
       "comissao": null,
       "valorVenda": 295000,
-      "reservada": "SIM",
+      "reservada": "NÃO",
       "dataReserva": null,
-      "motivoReserva": "CLIENTE"
+      "motivoReserva": ""
     },
     {
       "id": "33cc5ab5-32d3-8080-b3cb-f4ad48a6415e",
