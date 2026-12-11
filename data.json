@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:40:53Z",
+  "updated_at": "2026-12-11T14:50:56Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -1995,10 +1995,10 @@
       "fotos": "",
       "layout": "",
       "localizacao": "",
-      "valorVenda": null,
-      "reservada": "NÃO",
+      "valorVenda": 290000,
+      "reservada": "SIM",
       "dataReserva": null,
-      "motivoReserva": "",
+      "motivoReserva": "CLIENTE",
       "vendida": false
     },
     {
@@ -9389,7 +9389,7 @@
       "cidade": "SENADOR CANEDO",
       "link": "terrabela.html",
       "obs": "",
-      "qtd": 5
+      "qtd": 4
     },
     {
       "id": "33dc5ab5-32d3-8007-ae34-f15d90cc4115",
