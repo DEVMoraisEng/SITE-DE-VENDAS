@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:00:38Z",
+  "updated_at": "2026-12-14T22:10:50Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -1229,7 +1229,7 @@
       "setor": "RAVENA",
       "tipo": null,
       "modelo": "NÃO",
-      "avaliacao": null,
+      "avaliacao": 334000,
       "valorMao": null,
       "entregou": "",
       "fotos": "",
@@ -1249,7 +1249,7 @@
       "setor": "RAVENA",
       "tipo": null,
       "modelo": "NÃO",
-      "avaliacao": null,
+      "avaliacao": 334000,
       "valorMao": null,
       "entregou": "",
       "fotos": "",
@@ -5489,7 +5489,7 @@
       "setor": "RAVENA",
       "tipo": null,
       "modelo": "",
-      "avaliacao": null,
+      "avaliacao": 332000,
       "valorMao": null,
       "entregou": "",
       "fotos": "",
@@ -5509,7 +5509,7 @@
       "setor": "RAVENA",
       "tipo": null,
       "modelo": "",
-      "avaliacao": null,
+      "avaliacao": 332000,
       "valorMao": null,
       "entregou": "",
       "fotos": "",
