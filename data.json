@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-12-14T09:00:40Z",
+  "updated_at": "2026-12-14T09:50:49Z",
   "rows": [
-    {
-      "id": "435c5ab5-32d3-8107-8460-fdd0ec1cc28e",
-      "endereco": "CASSIMIRO J MARQUES DE ABREU QD 18 LT 08-11 B2",
-      "casa": 9,
-      "ref": "",
-      "setor": "MARQUES DE ABREU",
-      "tipo": null,
-      "modelo": "",
-      "avaliacao": null,
-      "valorMao": 294500,
-      "entregou": "",
-      "fotos": "",
-      "layout": "",
-      "localizacao": "",
-      "valorVenda": 310000,
-      "reservada": "SIM",
-      "dataReserva": null,
-      "motivoReserva": "CLIENTE",
-      "vendida": false
-    },
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
       "endereco": "FL 27 QD 37 LT 08",
