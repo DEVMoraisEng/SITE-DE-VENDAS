@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:00:37Z",
+  "updated_at": "2026-12-15T00:00:52Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -9156,8 +9156,8 @@
       "layout": "https://drive.google.com/file/d/13ezJ3G_mQTFue1fme9WC5A2M1doxPN_R/view?usp=drive_link",
       "localizacao": "https://www.google.com/maps/place/16%C2%B044'48.7%22S+49%C2%B021'25.3%22W/@-16.7468567,-49.3595886,794m/data=!3m2!1e3!4b1!4m4!3m3!8m2!3d-16.7468567!4d-49.357",
       "valorVenda": 300000,
-      "reservada": "SIM",
-      "dataReserva": "2026-12-14",
+      "reservada": "NÃO",
+      "dataReserva": null,
       "motivoReserva": "",
       "vendida": false
     },
