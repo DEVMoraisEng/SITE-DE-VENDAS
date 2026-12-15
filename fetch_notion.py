@@ -132,9 +132,15 @@ def _armazenou(page):
     return _sem_acento(gp_(page, "ARMAZENOU CONTRATO COMPRA E VENDA?", "ARMAZENOU CONTRATO COMPRA E VENDA? ")) in ("SIM", "AGIO")
 
 
+def _em_processo(page):
+    """PROCESSO DA VENDA = INICIADO/FINALIZADO: a esteira grava no clique em CASA VENDIDA e limpa no distrato."""
+    return _sem_acento(gp_(page, "PROCESSO DA VENDA")) in ("INICIADO", "FINALIZADO")
+
+
 def _reserva_cliente(page):
-    """Tem cliente e o contrato de compra e venda ainda não foi armazenado -> RESERVADA (sem prazo)."""
-    return bool(str(get_prop(page, "CLIENTES ") or "").strip()) and not _armazenou(page)
+    """Tem cliente, ou o processo da venda começou (CASA VENDIDA, 15/12/2026), e o contrato de compra e venda ainda não
+    foi armazenado -> RESERVADA (sem prazo)."""
+    return (bool(str(get_prop(page, "CLIENTES ") or "").strip()) or _em_processo(page)) and not _armazenou(page)
 
 
 def publicavel(rows):
