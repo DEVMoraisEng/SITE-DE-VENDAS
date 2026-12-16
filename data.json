@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:40:50Z",
+  "updated_at": "2026-12-16T13:51:06Z",
   "rows": [
     {
       "id": "437c5ab5-32d3-81c1-a56e-d86fb6213b09",
@@ -7829,7 +7829,7 @@
       "setor": "JOÃO BRAZ",
       "tipo": 1,
       "modelo": "SIM",
-      "avaliacao": null,
+      "avaliacao": 306000,
       "valorMao": 266000,
       "entregou": "",
       "fotos": "https://drive.google.com/drive/folders/1SDtI8FLU3TNmDgjGOA9nBip6P2sOmwKj?usp=drive_link",
