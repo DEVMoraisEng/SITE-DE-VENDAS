@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-12-16T15:00:42Z",
+  "updated_at": "2026-12-16T15:11:15Z",
   "rows": [
-    {
-      "id": "437c5ab5-32d3-81c1-a56e-d86fb6213b09",
-      "endereco": "TESTE PROCESSO VENDAS",
-      "casa": 1,
-      "ref": "",
-      "setor": "",
-      "tipo": null,
-      "modelo": "NÃO",
-      "avaliacao": null,
-      "valorMao": null,
-      "entregou": "",
-      "fotos": "",
-      "layout": "",
-      "localizacao": "",
-      "valorVenda": null,
-      "reservada": "SIM",
-      "dataReserva": null,
-      "motivoReserva": "CLIENTE",
-      "vendida": false
-    },
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
       "endereco": "FL 27 QD 37 LT 08",
