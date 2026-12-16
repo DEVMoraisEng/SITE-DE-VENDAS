@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:30:55Z",
+  "updated_at": "2026-12-16T12:40:52Z",
   "rows": [
     {
       "id": "437c5ab5-32d3-81c1-a56e-d86fb6213b09",
@@ -7659,7 +7659,7 @@
       "reservada": "NÃO",
       "dataReserva": null,
       "motivoReserva": "",
-      "vendida": true
+      "vendida": false
     },
     {
       "id": "33cc5ab5-32d3-804e-bec2-cc0a7c854177",
@@ -9337,7 +9337,7 @@
       "cidade": "GOIÂNIA",
       "link": "marquesdeabreu.html",
       "obs": "",
-      "qtd": 5
+      "qtd": 6
     },
     {
       "id": "33dc5ab5-32d3-8092-a813-f5ed47cec3c8",
