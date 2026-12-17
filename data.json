@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:31:04Z",
+  "updated_at": "2026-12-17T19:40:50Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -4316,9 +4316,9 @@
       "layout": "",
       "localizacao": "",
       "valorVenda": null,
-      "reservada": "NÃO",
+      "reservada": "SIM",
       "dataReserva": null,
-      "motivoReserva": "",
+      "motivoReserva": "CLIENTE",
       "vendida": false
     },
     {
@@ -4336,9 +4336,9 @@
       "layout": "",
       "localizacao": "",
       "valorVenda": null,
-      "reservada": "SIM",
+      "reservada": "NÃO",
       "dataReserva": null,
-      "motivoReserva": "CLIENTE",
+      "motivoReserva": "",
       "vendida": false
     },
     {
@@ -7676,9 +7676,9 @@
       "layout": "https://drive.google.com/file/d/1JX7Wb40Dzx-t8fO1KRfXILmPkLgV7aej/view?usp=drive_link",
       "localizacao": "",
       "valorVenda": 290000,
-      "reservada": "SIM",
+      "reservada": "NÃO",
       "dataReserva": null,
-      "motivoReserva": "CLIENTE",
+      "motivoReserva": "",
       "vendida": false
     },
     {
@@ -9317,7 +9317,7 @@
       "cidade": "GOIÂNIA",
       "link": "marquesdeabreu.html",
       "obs": "",
-      "qtd": 5
+      "qtd": 6
     },
     {
       "id": "33dc5ab5-32d3-8092-a813-f5ed47cec3c8",
