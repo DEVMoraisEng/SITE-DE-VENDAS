@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:30:55Z",
+  "updated_at": "2026-12-17T14:50:51Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -5508,7 +5508,7 @@
       "ref": "RR38",
       "setor": "RAVENA",
       "tipo": null,
-      "modelo": "",
+      "modelo": "SIM",
       "avaliacao": 332000,
       "valorMao": 275000,
       "entregou": "",
