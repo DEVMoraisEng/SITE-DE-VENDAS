@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:50:53Z",
+  "updated_at": "2026-12-17T20:00:55Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -4309,8 +4309,8 @@
       "setor": "TERRABELA CERRADO",
       "tipo": 1,
       "modelo": "",
-      "avaliacao": null,
-      "valorMao": null,
+      "avaliacao": 430000,
+      "valorMao": 300000,
       "entregou": "",
       "fotos": "",
       "layout": "",
