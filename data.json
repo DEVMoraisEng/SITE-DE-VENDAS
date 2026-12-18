@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:30:58Z",
+  "updated_at": "2026-12-18T19:50:56Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -1185,7 +1185,7 @@
       "id": "3bcc5ab5-32d3-806e-85b7-c0e838de61df",
       "endereco": "RR 02 QD 01 LT 23",
       "casa": 2,
-      "ref": "RR 49",
+      "ref": "RR49",
       "setor": "RAVENA",
       "tipo": 1,
       "modelo": "NÃO",
@@ -1205,7 +1205,7 @@
       "id": "3bcc5ab5-32d3-8071-b61a-fbfbbda8cb87",
       "endereco": "RR 02 QD 01 LT 23",
       "casa": 1,
-      "ref": "RR 48",
+      "ref": "RR48",
       "setor": "RAVENA",
       "tipo": 1,
       "modelo": "NÃO",
@@ -1636,8 +1636,8 @@
       "layout": "",
       "localizacao": "",
       "valorVenda": null,
-      "reservada": "NÃO",
-      "dataReserva": null,
+      "reservada": "SIM",
+      "dataReserva": "2026-12-18",
       "motivoReserva": "",
       "vendida": false
     },
@@ -2345,7 +2345,7 @@
       "id": "387c5ab5-32d3-8003-8049-d2c6175747c1",
       "endereco": "RR 01 QD 01 LT 08",
       "casa": 2,
-      "ref": "RR 45",
+      "ref": "RR45",
       "setor": "RAVENA",
       "tipo": 1,
       "modelo": "",
@@ -2365,7 +2365,7 @@
       "id": "387c5ab5-32d3-808f-9182-dfd4259feb0f",
       "endereco": "RR 01 QD 01 LT 08",
       "casa": 1,
-      "ref": "RR 44",
+      "ref": "RR44",
       "setor": "RAVENA",
       "tipo": 1,
       "modelo": "",
@@ -2525,7 +2525,7 @@
       "id": "373c5ab5-32d3-8043-9f83-e1b58f07f3b7",
       "endereco": "RR 01 QD 01 LT 09",
       "casa": 2,
-      "ref": "RR 47",
+      "ref": "RR47",
       "setor": "RAVENA",
       "tipo": 1,
       "modelo": "",
@@ -2545,7 +2545,7 @@
       "id": "373c5ab5-32d3-8092-a940-d4ebff1048ad",
       "endereco": "RR 01 QD 01 LT 09",
       "casa": 1,
-      "ref": "RR 46",
+      "ref": "RR46",
       "setor": "RAVENA",
       "tipo": 1,
       "modelo": "",
@@ -4296,9 +4296,9 @@
       "layout": "",
       "localizacao": "",
       "valorVenda": null,
-      "reservada": "NÃO",
+      "reservada": "SIM",
       "dataReserva": null,
-      "motivoReserva": "",
+      "motivoReserva": "CLIENTE",
       "vendida": false
     },
     {
@@ -9349,7 +9349,7 @@
       "cidade": "SENADOR CANEDO",
       "link": "terrabela.html",
       "obs": "",
-      "qtd": 7
+      "qtd": 6
     },
     {
       "id": "33dc5ab5-32d3-8007-ae34-f15d90cc4115",
