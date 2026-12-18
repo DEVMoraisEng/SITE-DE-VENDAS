@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T13:00:44Z",
+  "updated_at": "2026-12-18T14:00:55Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -8975,7 +8975,7 @@
       "fotos": "",
       "layout": "",
       "localizacao": "",
-      "valorVenda": null,
+      "valorVenda": 305000,
       "reservada": "NÃO",
       "dataReserva": null,
       "motivoReserva": "",
