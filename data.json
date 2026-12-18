@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:11:18Z",
+  "updated_at": "2026-12-18T19:20:58Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -5473,8 +5473,8 @@
       "valorMao": 275000,
       "entregou": "",
       "fotos": "https://drive.google.com/drive/u/0/folders/1-op_vvgcqDToqTdeu3zJj3H0f8QpOys3",
-      "layout": "",
-      "localizacao": "",
+      "layout": "https://drive.google.com/file/d/1ka3zbE9T3y_Wq4GinP6N0DK8y1nPcxmf/view?usp=sharing",
+      "localizacao": "https://maps.app.goo.gl/ExsPwsLyAp6osCLt5",
       "valorVenda": null,
       "reservada": "NÃO",
       "dataReserva": null,
