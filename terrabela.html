@@ -430,6 +430,22 @@ const CLS  = {modelo:'modelo',disponivel:'disponivel',reservada:'reservada',modv
  * ------------------------------------------------------------------------ */
 const FONTE_PORTAL = '/PORTAL-MORAIS/dist/mapa_vendas.json';
 const FONTE_LOCAL  = 'data.json';
+/* 18/12/2026 (Morais): o mapa lê PRIMEIRO o banco (portal-api /api/publico/mapa-vendas, PORTAL-API 0226), sem esperar a
+   fila banco -> Notion nem a publicação do portal, e com o prazo da reserva manual de Ajustes › Comercial. Só vale com a
+   chave mapaVendasBanco em 'novo' (ou ?fonte=banco na URL, para conferir em 'teste'). Falhou ou desligada: segue para o
+   dist/mapa_vendas.json e, depois, para o data.json, como antes. A regra de VENDIDA/RESERVADA é a mesma (REGRAS-TRAVADAS). */
+const FONTE_BANCO  = '/api/publico/mapa-vendas';
+const USAR_BANCO_SEMPRE = /(?:^|[?&])fonte=banco(?:&|$)/.test(location.search);
+async function lerBanco(){
+  try{
+    const r = await fetch(FONTE_BANCO, {cache:'no-store', credentials:'same-origin'});
+    if(!r.ok) return null;
+    const j = await r.json();
+    if(!j || !j.ok || !Array.isArray(j.rows) || !j.rows.length) return null;
+    if(j.modo !== 'novo' && !USAR_BANCO_SEMPRE) return null;
+    return { rows: adaptar(j.rows), updatedAt: j.updated_at || null, fonte: 'banco', tipos: j.tipos || [] };
+  }catch(e){ return null; }
+}
 
 /* O portal manda "vendida" (booleano) porque o NOME do cliente não é
    publicado — o mapa só precisa saber se a casa está vendida. Aqui isso vira
@@ -444,6 +460,8 @@ function adaptar(rows){
 }
 
 async function carregarLinhas(){
+  const doBanco = await lerBanco();
+  if(doBanco) return doBanco;
   try{
     const r = await fetch(FONTE_PORTAL+'?t='+Date.now(), {cache:'no-store'});
     if(!r.ok) throw new Error('HTTP '+r.status);
@@ -460,7 +478,9 @@ async function carregarLinhas(){
   }
 }
 
-const RESERVA_MS = 24*60*60*1000;
+const RESERVA_MS = 24*60*60*1000;   // padrão: 24 h corridas
+/* prazo da reserva manual do loteamento (Ajustes › Comercial, só diretor muda), quando a linha vem do banco */
+function reservaMs(row){ const h = Number(row && row.reservaHoras); return (Number.isFinite(h) && h > 0) ? h*3600000 : RESERVA_MS; }
 function reservaInicio(row){
   const d = row && row.dataReserva ? new Date(row.dataReserva) : null;
   return (d && !isNaN(d.getTime())) ? d : null;
@@ -470,14 +490,14 @@ function reservaAtiva(row){
   if(String(row.reservada||'').trim().toUpperCase() !== 'SIM') return false;
   const ini = reservaInicio(row);
   if(!ini) return true;                       // sem data: vale o SIM
-  return (Date.now() - ini.getTime()) < RESERVA_MS;
+  return (Date.now() - ini.getTime()) < reservaMs(row);
 }
 function textoReserva(row){
   /* 08/12/2026: com cliente e sem contrato de compra e venda armazenado = reservada, sem prazo */
   if(String(row && row.motivoReserva || '').toUpperCase() === 'CLIENTE') return 'Reservada';
   const ini = reservaInicio(row);
-  if(!ini) return 'Reservada 24h';
-  const falta = RESERVA_MS - (Date.now() - ini.getTime());
+  if(!ini) return 'Reservada '+Math.round(reservaMs(row)/3600000)+'h';
+  const falta = reservaMs(row) - (Date.now() - ini.getTime());
   if(falta <= 0) return 'Reserva vencida';
   const h = Math.floor(falta/3600000), m = Math.floor((falta%3600000)/60000);
   return h >= 1 ? ('Reservada · faltam '+h+'h') : ('Reservada · faltam '+m+'min');
