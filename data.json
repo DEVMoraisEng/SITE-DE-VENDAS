@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:00:41Z",
+  "updated_at": "2026-12-18T19:11:18Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -66,26 +66,6 @@
       "endereco": "FL 27 QD 37 LT 09",
       "casa": 1,
       "ref": "FLO13",
-      "setor": "FLORENÇA",
-      "tipo": null,
-      "modelo": "",
-      "avaliacao": null,
-      "valorMao": null,
-      "entregou": "",
-      "fotos": "",
-      "layout": "",
-      "localizacao": "",
-      "valorVenda": null,
-      "reservada": "",
-      "dataReserva": null,
-      "motivoReserva": "",
-      "vendida": false
-    },
-    {
-      "id": "430c5ab5-32d3-81d5-a925-d2b5b92dba3a",
-      "endereco": "FL 27 QD 37 LT 09",
-      "casa": 2,
-      "ref": "FLO14",
       "setor": "FLORENÇA",
       "tipo": null,
       "modelo": "",
@@ -5487,7 +5467,7 @@
       "casa": 1,
       "ref": "RR38",
       "setor": "RAVENA",
-      "tipo": null,
+      "tipo": 1,
       "modelo": "SIM",
       "avaliacao": 332000,
       "valorMao": 275000,
