@@ -683,19 +683,22 @@ function calcStatus(row, all){
   return 'vendida';
 }
 
+/* 18/12/2026 (Morais): o REF é comparado sem espaços e sem diferença de maiúsculas, igual ao mapa de obras.
+   Assim "RR 46" digitado no Notion acha o polígono RR46. Não mexe na regra de VENDIDA/RESERVADA/DISPONÍVEL. */
+const refK = s => String(s==null?'':s).toUpperCase().replace(/\s+/g,'');
 function paintMap(rows){
   rows.forEach(r=>{ r._st = calcStatus(r, rows); });
   const stMap = {};
   rows.filter(r=>r.ref&&r._st).forEach(r=>{
-    const ci = PRIO.indexOf(r._st), ai = stMap[r.ref]!=null ? PRIO.indexOf(stMap[r.ref]) : 99;
-    if(ci < ai) stMap[r.ref] = r._st;
+    const ci = PRIO.indexOf(r._st), ai = stMap[refK(r.ref)]!=null ? PRIO.indexOf(stMap[refK(r.ref)]) : 99;
+    if(ci < ai) stMap[refK(r.ref)] = r._st;
   });
   document.querySelectorAll('#Map polygon, #Map path').forEach(p=>{
     p.className.baseVal = '';
-    const st = stMap[p.id];
+    const st = stMap[refK(p.id)];
     if(st && CLS[st]) p.classList.add(CLS[st]);
     p.addEventListener('mousemove', e=>{
-      const lotes = rows.filter(r=>r.ref===p.id);
+      const lotes = rows.filter(r=>refK(r.ref)===refK(p.id));
       if(!lotes.length){ tip.classList.remove('on'); return; }
       let h='<strong>'+p.id+'</strong><br>';
       lotes.forEach(l=>{
