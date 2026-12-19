@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:30:53Z",
+  "updated_at": "2026-12-19T18:40:56Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -4275,7 +4275,7 @@
       "fotos": "",
       "layout": "",
       "localizacao": "",
-      "valorVenda": null,
+      "valorVenda": 315000,
       "reservada": "SIM",
       "dataReserva": null,
       "motivoReserva": "CLIENTE",
