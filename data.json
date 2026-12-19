@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:31:02Z",
+  "updated_at": "2026-12-19T12:41:09Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -2168,13 +2168,13 @@
       "ref": "TB100",
       "setor": "TERRABELA CERRADO",
       "tipo": 1,
-      "modelo": "",
+      "modelo": "SIM",
       "avaliacao": null,
       "valorMao": null,
       "entregou": "",
-      "fotos": "",
+      "fotos": "https://drive.google.com/drive/folders/1KVoEYZgOTL3KP0S-hOIymL-tYkuPqcFc?usp=drive_link",
       "layout": "https://drive.google.com/file/d/1SBnLU-nVzkvjT1FeBcRtSnfBqNrZTz1b/view?usp=drive_link",
-      "localizacao": "",
+      "localizacao": "https://www.google.com/maps/place/16%C2%B043'36.7%22S+49%C2%B005'58.1%22W/@-16.7269562,-49.1002108,312m/data=!3m1!1e3!4m4!3m3!8m2!3d-16.7268562!4d-",
       "valorVenda": null,
       "reservada": "NÃO",
       "dataReserva": null,
