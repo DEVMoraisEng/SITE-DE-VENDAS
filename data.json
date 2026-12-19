@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:42:22Z",
+  "updated_at": "2026-12-19T10:30:54Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -9108,7 +9108,7 @@
       "ref": "A8",
       "setor": "ACROPOLE",
       "tipo": 2,
-      "modelo": "",
+      "modelo": "SIM",
       "avaliacao": 358000,
       "valorMao": 285000,
       "entregou": "",
@@ -9128,7 +9128,7 @@
       "ref": "A7",
       "setor": "ACROPOLE",
       "tipo": 2,
-      "modelo": "SIM",
+      "modelo": "NÃO",
       "avaliacao": 350000,
       "valorMao": 282250,
       "entregou": "",
