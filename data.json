@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:00:50Z",
+  "updated_at": "2026-12-19T12:31:02Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -2173,7 +2173,7 @@
       "valorMao": null,
       "entregou": "",
       "fotos": "",
-      "layout": "",
+      "layout": "https://drive.google.com/file/d/1SBnLU-nVzkvjT1FeBcRtSnfBqNrZTz1b/view?usp=drive_link",
       "localizacao": "",
       "valorVenda": null,
       "reservada": "NÃO",
@@ -4368,7 +4368,7 @@
       "ref": "TB31",
       "setor": "TERRABELA CERRADO",
       "tipo": 1,
-      "modelo": "SIM",
+      "modelo": "NÃO",
       "avaliacao": 360000,
       "valorMao": 275000,
       "entregou": "",
