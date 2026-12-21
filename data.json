@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-21T18:30:52Z",
+  "updated_at": "2026-12-21T18:50:55Z",
   "rows": [
     {
       "id": "43dc5ab5-32d3-81a3-9113-e12498b9e06a",
       "endereco": "TB 15 QD 47 LT 18",
       "casa": 2,
       "ref": "",
-      "setor": "",
+      "setor": "TERRABELA CERRADO",
       "tipo": null,
       "modelo": "",
       "avaliacao": null,
@@ -26,7 +26,7 @@
       "endereco": "TB 15 QD 47 LT 18",
       "casa": 1,
       "ref": "",
-      "setor": "",
+      "setor": "TERRABELA CERRADO",
       "tipo": null,
       "modelo": "",
       "avaliacao": null,
