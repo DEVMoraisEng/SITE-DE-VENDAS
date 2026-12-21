@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:06:47Z",
+  "updated_at": "2026-12-21T14:10:58Z",
   "rows": [
     {
       "id": "430c5ab5-32d3-81ca-afad-e78e644873f7",
@@ -2170,7 +2170,7 @@
       "tipo": 1,
       "modelo": "SIM",
       "avaliacao": null,
-      "valorMao": null,
+      "valorMao": 300000,
       "entregou": "",
       "fotos": "https://drive.google.com/drive/folders/1KVoEYZgOTL3KP0S-hOIymL-tYkuPqcFc?usp=drive_link",
       "layout": "https://drive.google.com/file/d/1SBnLU-nVzkvjT1FeBcRtSnfBqNrZTz1b/view?usp=drive_link",
@@ -9349,7 +9349,7 @@
       "cidade": "SENADOR CANEDO",
       "link": "terrabela.html",
       "obs": "",
-      "qtd": 5
+      "qtd": 6
     },
     {
       "id": "33dc5ab5-32d3-8007-ae34-f15d90cc4115",
