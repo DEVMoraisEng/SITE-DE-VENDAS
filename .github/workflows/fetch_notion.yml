@@ -2,6 +2,8 @@ name: Atualizar dados do Notion
 
 on:
   workflow_dispatch:
+    inputs:
+      so_comparar: { type: boolean, default: false, description: "só comparar Supabase x Notion (não grava nem publica)" }
   # Disparado pelo Google Apps Script (VerificarAtualizacoesVendas.gs) sempre
   # que ele detecta alteração no banco de VENDAS do Notion. Veja o próprio
   # .gs para o comando curl/UrlFetchApp que dispara este evento.
@@ -18,7 +20,29 @@ on:
     - cron: '0 * * * *'
 
 jobs:
+  comparar:
+    if: ${{ inputs.so_comparar }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Gerar pelas duas fontes e comparar (só contagens)
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATABASE_ID: 33cc5ab532d38047ae3aee8b87ac1f4d
+          PORTAL_ROBOS_ID: ${{ secrets.PORTAL_ROBOS_ID }}
+          PORTAL_ROBOS_SEGREDO: ${{ secrets.PORTAL_ROBOS_SEGREDO }}
+        run: |
+          python fetch_notion.py && mv data.json /tmp/notion.json && git checkout data.json
+          ROBOS_FONTE=banco python fetch_notion.py && mv data.json /tmp/banco.json
+          python comparar_fontes.py /tmp/notion.json /tmp/banco.json
+
   fetch:
+    if: ${{ !inputs.so_comparar }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -33,11 +57,13 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Buscar dados do Notion
+      # 22/12/2026: do Supabase, pelo portal (antes: Notion)
+      - name: Buscar dados do portal
         env:
-          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
-          NOTION_DATABASE_ID_DISP: ${{ secrets.NOTION_DATABASE_ID_DISP }}
+          ROBOS_FONTE: banco
+          NOTION_DATABASE_ID: 33cc5ab532d38047ae3aee8b87ac1f4d
+          PORTAL_ROBOS_ID: ${{ secrets.PORTAL_ROBOS_ID }}
+          PORTAL_ROBOS_SEGREDO: ${{ secrets.PORTAL_ROBOS_SEGREDO }}
         run: python fetch_notion.py
 
       - name: Commit e push do data.json
