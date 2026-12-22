@@ -1,7 +1,8 @@
 """
 fetch_notion.py
-Busca registros dos dois bancos Notion (vendas + disponibilidades)
-e salva data.json na raiz do repositório.
+Busca registros das duas bases (vendas + disponibilidades) e salva data.json na raiz do repositório.
+22/12/2026: com ROBOS_FONTE=banco (é como o workflow roda) lê do Supabase, pelo portal (notion_portal.py), e não do
+Notion. Só muda DE ONDE vem o dado: as regras do mapa (REGRAS-TRAVADAS.md) são as mesmas.
 Executado pelo GitHub Actions automaticamente.
 """
 import json
@@ -9,6 +10,8 @@ import os
 import urllib.request
 import urllib.error
 from datetime import datetime, timezone
+
+import notion_portal
 
 TOKEN_VENDAS  = os.environ.get("NOTION_TOKEN", "")
 TOKEN_DISP    = os.environ.get("NOTION_TOKEN_DISP", "") or TOKEN_VENDAS
@@ -23,7 +26,29 @@ def make_headers(token):
         "Content-Type": "application/json",
     }
 
+def fetch_banco(db_id):
+    """A base inteira pelo portal, das mais novas para as mais antigas (a ordem em que o Notion devolvia).
+    Portal fora, base não liberada ou vazia = para tudo e o data.json fica como estava (nunca publica mapa vazio)."""
+    try:
+        paginas = notion_portal.portal().ler(db_id)
+    except (notion_portal.ErroPortal, notion_portal.acesso_portal.LeituraPortalFalhou) as e:
+        raise SystemExit("ERRO: " + str(e))
+    if not paginas:
+        raise SystemExit("ERRO: a base " + db_id[:8] + " veio vazia do portal")
+    try:
+        with open(OUTPUT, encoding="utf-8") as f:
+            velho = json.load(f)
+        ordem = {r["id"]: i for i, r in enumerate((velho.get("rows") or []) + (velho.get("disponibilidades") or []))}
+    except (OSError, ValueError, KeyError):
+        ordem = {}
+    paginas.sort(key=lambda p: ordem.get(p["id"], -1))
+    paginas.sort(key=lambda p: p.get("created_time") or "", reverse=True)
+    return paginas
+
+
 def fetch_all(db_id, token):
+    if notion_portal.ativo():
+        return fetch_banco(db_id)
     url = "https://api.notion.com/v1/databases/" + db_id + "/query"
     headers = make_headers(token)
     results, cursor = [], None
@@ -176,7 +201,7 @@ def normalize_disp(page):
     }
 
 if __name__ == "__main__":
-    if not TOKEN_VENDAS or not DB_VENDAS:
+    if not DB_VENDAS or not (TOKEN_VENDAS or notion_portal.ativo()):
         raise SystemExit("ERROR: NOTION_TOKEN e NOTION_DATABASE_ID devem estar definidos.")
 
     # 1. Banco de vendas

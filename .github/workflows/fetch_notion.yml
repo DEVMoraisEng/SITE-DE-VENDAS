@@ -33,11 +33,13 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Buscar dados do Notion
+      # 22/12/2026: do Supabase, pelo portal (antes: Notion). Voltar atrás: reverter este arquivo
+      - name: Buscar dados do portal
         env:
-          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
-          NOTION_DATABASE_ID_DISP: ${{ secrets.NOTION_DATABASE_ID_DISP }}
+          ROBOS_FONTE: banco
+          NOTION_DATABASE_ID: 33cc5ab532d38047ae3aee8b87ac1f4d
+          PORTAL_ROBOS_ID: ${{ secrets.PORTAL_ROBOS_ID }}
+          PORTAL_ROBOS_SEGREDO: ${{ secrets.PORTAL_ROBOS_SEGREDO }}
         run: python fetch_notion.py
 
       - name: Commit e push do data.json
