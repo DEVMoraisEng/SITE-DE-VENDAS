@@ -18,6 +18,11 @@ Regra em vigor (08/12/2026, com o acréscimo de 15/12/2026, pedidos e confirmado
     coluna e a casa volta ao normal. Sai no mapa com o mesmo `motivoReserva = "CLIENTE"`;
   - **reserva manual**: RESERVADA = SIM marcada no portal; vale **24 h corridas** a partir de DATA DA RESERVA
     (o vigia `verificarReservas` do Apps Script volta para NÃO; o mapa também conta as 24 h).
+    **Prazo editável (decisão do Morais em 11/12/2026, igual ao PORTAL-MORAIS/REGRAS-TRAVADAS.md):** o prazo da reserva
+    manual de cada loteamento fica em **Ajustes › Comercial** (`reserva_empreendimento`, PORTAL-API 0023), começando em
+    24 h; só diretor muda. Desde 18/12/2026 o mapa lê esse valor quando os dados vêm do banco
+    (`/api/publico/mapa-vendas`, PORTAL-API 0226, campo `reservaHoras` de cada casa); sem ele, continuam as 24 h fixas.
+    O resto desta regra (VENDIDA, reservada sem prazo com cliente) **não** muda por Ajustes.
 - Nada mais decide: DATA DA VENDA não decide o mapa, e **não existem** a régua do SINAL nem a do contrato
   (CONTRATO - GERADO EM / 48 h).
 - Na planilha de Gestão de Vendas, "vendida" continua sendo "tem cliente" (contadores e médias de vendas); a regra
