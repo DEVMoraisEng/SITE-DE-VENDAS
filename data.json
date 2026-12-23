@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:30:56Z",
+  "updated_at": "2026-12-23T21:00:37Z",
   "rows": [
     {
       "id": "43dc5ab5-32d3-81a3-9113-e12498b9e06a",
@@ -8909,13 +8909,13 @@
       "setor": "ACROPOLE",
       "tipo": 1,
       "modelo": "",
-      "avaliacao": null,
-      "valorMao": null,
+      "avaliacao": 418000,
+      "valorMao": 304000,
       "entregou": "",
       "fotos": "",
       "layout": "",
       "localizacao": "",
-      "valorVenda": null,
+      "valorVenda": 320000,
       "reservada": "NÃO",
       "dataReserva": null,
       "motivoReserva": "",
@@ -8929,13 +8929,13 @@
       "setor": "ACROPOLE",
       "tipo": 1,
       "modelo": "",
-      "avaliacao": null,
-      "valorMao": null,
+      "avaliacao": 375000,
+      "valorMao": 294500,
       "entregou": "",
       "fotos": "",
       "layout": "",
       "localizacao": "",
-      "valorVenda": null,
+      "valorVenda": 310000,
       "reservada": "NÃO",
       "dataReserva": null,
       "motivoReserva": "",
@@ -9349,7 +9349,7 @@
       "cidade": "GOIÂNIA",
       "link": "https://drive.google.com/drive/folders/1ADoZhPG7PQtos7xii-OcJtyGOhblMz4F?usp=drive_link",
       "obs": "",
-      "qtd": 6
+      "qtd": 8
     },
     {
       "id": "33dc5ab5-32d3-8032-8ba8-c7897dc08d20",
