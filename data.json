@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:34:48Z",
+  "updated_at": "2026-12-28T20:06:04Z",
   "rows": [
     {
       "id": "43dc5ab5-32d3-81a3-9113-e12498b9e06a",
@@ -2489,7 +2489,7 @@
       "setor": "TERRABELA CERRADO",
       "tipo": 2,
       "modelo": "SIM",
-      "avaliacao": null,
+      "avaliacao": 350000,
       "valorMao": null,
       "entregou": "",
       "fotos": "https://drive.google.com/drive/folders/18-HCuQDi8H_95zUP4pSGCuLnYho-G_T9?usp=drive_link",
@@ -2509,7 +2509,7 @@
       "setor": "TERRABELA CERRADO",
       "tipo": 1,
       "modelo": "",
-      "avaliacao": null,
+      "avaliacao": 348000,
       "valorMao": null,
       "entregou": "",
       "fotos": "",
