@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:06:02Z",
+  "updated_at": "2026-12-29T16:51:04Z",
   "rows": [
     {
       "id": "43dc5ab5-32d3-81a3-9113-e12498b9e06a",
@@ -8716,9 +8716,9 @@
       "layout": "",
       "localizacao": "",
       "valorVenda": 320000,
-      "reservada": "NÃO",
+      "reservada": "SIM",
       "dataReserva": null,
-      "motivoReserva": "",
+      "motivoReserva": "CLIENTE",
       "vendida": false
     },
     {
@@ -9149,7 +9149,7 @@
       "cidade": "GOIÂNIA",
       "link": "https://drive.google.com/drive/folders/1ADoZhPG7PQtos7xii-OcJtyGOhblMz4F?usp=drive_link",
       "obs": "",
-      "qtd": 8
+      "qtd": 7
     },
     {
       "id": "33dc5ab5-32d3-8032-8ba8-c7897dc08d20",
