@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:36:16Z",
+  "updated_at": "2026-12-30T22:51:07Z",
   "rows": [
     {
       "id": "43dc5ab5-32d3-81a3-9113-e12498b9e06a",
@@ -6749,13 +6749,13 @@
       "setor": "PQ DOS BURITIS",
       "tipo": 1,
       "modelo": "",
-      "avaliacao": null,
-      "valorMao": null,
+      "avaliacao": 346000,
+      "valorMao": 270000,
       "entregou": "",
       "fotos": "",
       "layout": "",
       "localizacao": "",
-      "valorVenda": null,
+      "valorVenda": 285000,
       "reservada": "SIM",
       "dataReserva": null,
       "motivoReserva": "CLIENTE",
