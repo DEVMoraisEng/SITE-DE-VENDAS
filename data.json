@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T13:51:02Z",
+  "updated_at": "2026-12-30T15:00:39Z",
   "rows": [
     {
       "id": "43dc5ab5-32d3-81a3-9113-e12498b9e06a",
@@ -6749,13 +6749,13 @@
       "setor": "PQ DOS BURITIS",
       "tipo": 1,
       "modelo": "",
-      "avaliacao": null,
-      "valorMao": null,
+      "avaliacao": 346000,
+      "valorMao": 270000,
       "entregou": "",
       "fotos": "",
       "layout": "",
       "localizacao": "",
-      "valorVenda": null,
+      "valorVenda": 285000,
       "reservada": "NÃO",
       "dataReserva": null,
       "motivoReserva": "",
@@ -9181,7 +9181,7 @@
       "cidade": "SENADOR CANEDO",
       "link": "pqdosburitis.html",
       "obs": "",
-      "qtd": 0
+      "qtd": 1
     },
     {
       "id": "33dc5ab5-32d3-800e-85e3-feaaa51d7480",
