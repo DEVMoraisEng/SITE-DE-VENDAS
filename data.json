@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:06:02Z",
+  "updated_at": "2026-12-30T22:36:16Z",
   "rows": [
     {
       "id": "43dc5ab5-32d3-81a3-9113-e12498b9e06a",
@@ -6756,9 +6756,9 @@
       "layout": "",
       "localizacao": "",
       "valorVenda": null,
-      "reservada": "NÃO",
+      "reservada": "SIM",
       "dataReserva": null,
-      "motivoReserva": "",
+      "motivoReserva": "CLIENTE",
       "vendida": false
     },
     {
