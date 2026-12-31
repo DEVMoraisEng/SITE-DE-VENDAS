@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:51:00Z",
+  "updated_at": "2026-12-31T14:06:03Z",
   "rows": [
     {
       "id": "43dc5ab5-32d3-81a3-9113-e12498b9e06a",
@@ -6750,12 +6750,12 @@
       "tipo": 1,
       "modelo": "",
       "avaliacao": 346000,
-      "valorMao": 270000,
+      "valorMao": 275000,
       "entregou": "",
       "fotos": "",
       "layout": "",
       "localizacao": "",
-      "valorVenda": 285000,
+      "valorVenda": 290000,
       "reservada": "SIM",
       "dataReserva": null,
       "motivoReserva": "CLIENTE",
