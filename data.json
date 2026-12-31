@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:35:59Z",
+  "updated_at": "2026-12-31T13:51:00Z",
   "rows": [
     {
       "id": "43dc5ab5-32d3-81a3-9113-e12498b9e06a",
@@ -6735,10 +6735,10 @@
       "fotos": "",
       "layout": "",
       "localizacao": "",
-      "valorVenda": 292000,
-      "reservada": "SIM",
+      "valorVenda": null,
+      "reservada": "NÃO",
       "dataReserva": null,
-      "motivoReserva": "CLIENTE",
+      "motivoReserva": "",
       "vendida": false
     },
     {
@@ -9181,7 +9181,7 @@
       "cidade": "SENADOR CANEDO",
       "link": "pqdosburitis.html",
       "obs": "",
-      "qtd": 0
+      "qtd": 1
     },
     {
       "id": "33dc5ab5-32d3-800e-85e3-feaaa51d7480",
