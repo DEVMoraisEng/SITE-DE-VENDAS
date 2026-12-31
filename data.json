@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:21:00Z",
+  "updated_at": "2026-12-31T14:35:55Z",
   "rows": [
     {
       "id": "43dc5ab5-32d3-81a3-9113-e12498b9e06a",
@@ -6736,8 +6736,8 @@
       "layout": "",
       "localizacao": "",
       "valorVenda": 292000,
-      "reservada": "NÃO",
-      "dataReserva": null,
+      "reservada": "SIM",
+      "dataReserva": "2026-12-31",
       "motivoReserva": "",
       "vendida": false
     },
