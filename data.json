@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:06:01Z",
+  "updated_at": "2026-12-31T15:21:08Z",
   "rows": [
     {
       "id": "43dc5ab5-32d3-81a3-9113-e12498b9e06a",
@@ -6739,7 +6739,7 @@
       "reservada": "SIM",
       "dataReserva": "2026-12-31",
       "motivoReserva": "",
-      "vendida": false
+      "vendida": true
     },
     {
       "id": "33cc5ab5-32d3-80f5-b8c5-ce960e18bca8",
@@ -9181,7 +9181,7 @@
       "cidade": "SENADOR CANEDO",
       "link": "pqdosburitis.html",
       "obs": "",
-      "qtd": 1
+      "qtd": 0
     },
     {
       "id": "33dc5ab5-32d3-800e-85e3-feaaa51d7480",
